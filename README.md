@@ -1,5 +1,9 @@
 # Kratos Project Template
 
+## review-b端
+商家端。
+详见https://github.com/HayesYu/go_kratos_review_service
+
 ## Install Kratos
 ```
 go install github.com/go-kratos/kratos/cmd/kratos/v2@latest
