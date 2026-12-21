@@ -1,5 +1,7 @@
 # Kratos Project Template
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 ## review-b端
 商家端。
 详见https://github.com/HayesYu/go_kratos_review_service
